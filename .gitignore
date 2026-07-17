@@ -1,0 +1,29 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+.buildenv/
+
+# PyInstaller
+build/
+dist/
+*.toc
+*.pkg
+
+# Recorded sensor data
+records/
+bracelet_record_*/
+*.csv
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
